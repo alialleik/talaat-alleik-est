@@ -1,0 +1,363 @@
+/* Arabic-specific styles */
+html[lang="ar"] {
+    font-family: 'Noto Sans Arabic', 'Amiri', 'Tahoma', sans-serif;
+}
+
+/* Typography adjustments for Arabic */
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] h4,
+html[lang="ar"] h5,
+html[lang="ar"] h6 {
+    font-family: 'Amiri', 'Noto Sans Arabic', serif;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+html[lang="ar"] body {
+    font-family: 'Noto Sans Arabic', 'Tahoma', sans-serif;
+    line-height: 1.7;
+}
+
+/* RTL-specific adjustments */
+html[dir="rtl"] .nav-container {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .nav-menu {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .language-switcher {
+    margin-left: 0;
+    margin-right: 1rem;
+}
+
+html[dir="rtl"] .hero-content {
+    grid-template-columns: 1fr 2fr;
+    text-align: right;
+}
+
+html[dir="rtl"] .hero-cta {
+    justify-content: flex-end;
+}
+
+html[dir="rtl"] .contact-content {
+    direction: rtl;
+}
+
+html[dir="rtl"] .contact-card {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+html[dir="rtl"] .contact-card > div {
+    text-align: right;
+}
+
+html[dir="rtl"] .footer-content {
+    text-align: right;
+}
+
+html[dir="rtl"] .footer-links ul {
+    text-align: right;
+}
+
+html[dir="rtl"] .social-links {
+    justify-content: flex-end;
+}
+
+/* Form adjustments for RTL */
+html[dir="rtl"] .form-group {
+    text-align: right;
+}
+
+html[dir="rtl"] .form-group label {
+    text-align: right;
+}
+
+html[dir="rtl"] .form-group input,
+html[dir="rtl"] .form-group select,
+html[dir="rtl"] .form-group textarea {
+    text-align: right;
+    direction: rtl;
+}
+
+html[dir="rtl"] .form-group select {
+    background-position: left 12px center;
+}
+
+/* Button adjustments for RTL */
+html[dir="rtl"] .btn {
+    flex-direction: row-reverse;
+}
+
+/* Navigation adjustments for RTL */
+html[dir="rtl"] .nav-link::after {
+    right: 0;
+    left: auto;
+}
+
+/* Statistics adjustments for RTL */
+html[dir="rtl"] .hero-stats {
+    text-align: center;
+}
+
+html[dir="rtl"] .stat {
+    text-align: center;
+}
+
+/* Arabic font size adjustments */
+html[lang="ar"] .hero-title {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.2;
+}
+
+html[lang="ar"] .hero-subtitle {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.3;
+}
+
+html[lang="ar"] .section-title {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.3;
+}
+
+html[lang="ar"] .about-card h3,
+html[lang="ar"] .service-card h3 {
+    font-size: 1.5rem;
+    line-height: 1.4;
+}
+
+html[lang="ar"] .contact-card h3 {
+    font-size: 1.25rem;
+    line-height: 1.4;
+}
+
+/* Improve Arabic text readability */
+html[lang="ar"] p {
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+html[lang="ar"] .hero-description {
+    font-size: 1.2rem;
+    line-height: 1.7;
+}
+
+html[lang="ar"] .section-subtitle {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* Mobile responsiveness for Arabic */
+@media (max-width: 768px) {
+    html[dir="rtl"] .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    html[dir="rtl"] .hero-cta {
+        justify-content: center;
+    }
+    
+    html[dir="rtl"] .nav-menu {
+        text-align: right;
+    }
+    
+    html[dir="rtl"] .footer-content {
+        text-align: center;
+    }
+    
+    html[dir="rtl"] .social-links {
+        justify-content: center;
+    }
+}
+
+/* Ensure proper Arabic character rendering */
+html[lang="ar"] * {
+    font-feature-settings: "liga" 1, "kern" 1;
+    text-rendering: optimizeLegibility;
+}
+
+/* Arabic-specific animations */
+html[lang="ar"] .fade-in-up {
+    animation: fadeInUpAr 0.6s ease-out;
+}
+
+@keyframes fadeInUpAr {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Improve Arabic text in cards */
+html[lang="ar"] .about-card,
+html[lang="ar"] .service-card {
+    text-align: center;
+}
+
+html[lang="ar"] .about-card p,
+html[lang="ar"] .service-card p {
+    text-align: center;
+    font-size: 1.05rem;
+}
+
+/* Contact form in Arabic */
+html[lang="ar"] .contact-form {
+    direction: rtl;
+}
+
+html[lang="ar"] .btn {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+/* Better spacing for Arabic text */
+html[lang="ar"] .nav-link {
+    padding: 0.5rem 0;
+    font-size: 1.05rem;
+}
+
+html[lang="ar"] .nav-logo h1 {
+    font-size: 1.2rem;
+    line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+    html[lang="ar"] .nav-logo h1 {
+        font-size: 1rem;
+        line-height: 1.1;
+    }
+}
+
+html[lang="ar"] .brand-tagline {
+    font-size: 0.8rem;
+    line-height: 1.3;
+}
+
+/* Ensure proper alignment for Arabic numerals */
+html[lang="ar"] .stat-number {
+    font-family: 'Inter', sans-serif;
+    direction: ltr;
+    display: inline-block;
+}
+
+html[lang="ar"] .stat-label {
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Footer adjustments */
+html[lang="ar"] .footer-bottom {
+    font-size: 0.95rem;
+}
+
+/* Form validation message adjustments */
+html[dir="rtl"] .form-group input:focus,
+html[dir="rtl"] .form-group select:focus,
+html[dir="rtl"] .form-group textarea:focus {
+    text-align: right;
+}
+
+/* Improved readability for Arabic links */
+html[lang="ar"] .footer-links a {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Navigation hover effects for RTL */
+html[dir="rtl"] .nav-link:hover::after {
+    width: 100%;
+    right: 0;
+    left: auto;
+}
+
+/* Fix animation issues for Arabic */
+html[lang="ar"] .service-card,
+html[lang="ar"] .about-card,
+html[lang="ar"] .contact-card {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+}
+
+/* Apply smooth reveal only when intersecting */
+html[lang="ar"] .service-card.animate-in,
+html[lang="ar"] .about-card.animate-in,
+html[lang="ar"] .contact-card.animate-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUpAr 0.6s ease-out forwards;
+}
+
+/* Ensure service cards are always visible in Arabic */
+html[lang="ar"] .services-grid .service-card {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RTL Slideshow adjustments */
+html[dir="rtl"] .slide-content {
+    grid-template-columns: 1fr 1fr;
+    direction: rtl;
+}
+
+html[dir="rtl"] .slide-text {
+    text-align: right;
+    padding: 3rem;
+}
+
+html[dir="rtl"] .slide-nav.prev {
+    right: 1rem;
+    left: auto;
+}
+
+html[dir="rtl"] .slide-nav.next {
+    left: 1rem;
+    right: auto;
+}
+
+/* Arabic slideshow text improvements */
+html[lang="ar"] .slide-text h3 {
+    font-family: 'Amiri', serif;
+    font-size: 1.8rem;
+    line-height: 1.4;
+}
+
+html[lang="ar"] .slide-text p {
+    font-family: 'Noto Sans Arabic', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    html[dir="rtl"] .slide-content {
+        grid-template-columns: 1fr;
+    }
+    
+    html[dir="rtl"] .slide-text {
+        text-align: center;
+        padding: 2rem;
+    }
+    
+    html[dir="rtl"] .slide-nav.prev {
+        right: 0.5rem;
+    }
+    
+    html[dir="rtl"] .slide-nav.next {
+        left: 0.5rem;
+    }
+    
+    html[lang="ar"] .slide-text h3 {
+        font-size: 1.5rem;
+    }
+}
